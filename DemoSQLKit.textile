@@ -96,3 +96,20 @@ for (int i = 0; i < 10; i++) {
 }
 kit.executeBatch();
 kit.commit();   // 提交批量操作
+
+p. 上述的使用方式中通过在SQL中植入?作为参数的占位符，再通过参数列表进行一对一的位置填充。除了这样的方法外，SQLKit还支持在SQL中植入参数名的方式来指定填充某些参数。
+
+bc.. // 在SQL语句中嵌入参数名
+sql = "SELECT * FROM `table` WHERE `id`>?i? AND `text`<?tx?";
+
+// 在Map<String,Object>对象中指定参数
+Map<String, Object> data = new HashMap<String, Object>();
+data.put("i", 5);
+data.put("tx", "8");
+
+// 以data作为参数查询，将其中的i与tx值填充至SQL中的相应位置
+rs = kit.query(sql, data);
+while (rs.next())
+{
+	// 在这里遍历每一条记录
+}
