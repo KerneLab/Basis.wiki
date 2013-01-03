@@ -66,7 +66,7 @@ public class DemoSQLKit
         }
 }
 
-p. 为了省去不必要的代码，下述代码应当在上面的try-catch块中
+p. 下面的代码省去了try-catch部分
 
 bc.. sql = "SELECT * FROM `table` WHERE `id`<?";
 rs = kit.query(sql, 10); // 这里的10就是把10这个值填充到上面语句中的?位置
