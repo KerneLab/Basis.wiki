@@ -1,6 +1,6 @@
 h2. 使用JSON
 
-p. JSON是JavaScript Object Notation缩写，用轻量级的文本形式描述对象的结构与取值。
+p. "JSON":https://github.com/KerneLab/Basis/blob/master/src/org/kernelab/basis/JSON.java 是JavaScript Object Notation缩写，用轻量级的文本形式描述对象的结构与取值。
 一个最典型的JSON文本类似于{"id":1,"name":"King"}
 JSON在Java中的实现继承了Map接口，并且可以解析/生成JSON文本。
 
