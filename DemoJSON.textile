@@ -67,10 +67,10 @@ p. JSON可以通过反射特性读取POJO，POJO中所有通过getter开放的�
 
 bc.. public class DemoPOJO
 {
-	private int					id;
+	private int				id;
 	private String				name;
 	private double				value;
-	private Map<String, Object>	dict;
+	private Map<String, Object>		dict;
 	private float				income;
 
 	public DemoPOJO()
