@@ -39,7 +39,11 @@ p. attr(String,Object)方法支持链式调用。
 
 bc.. System.out.println("链式调用attr方法：" + json.attr("id", 3).attr("name", "Quene").toString(0));
 
-p. 值得注意的是，attr系列方法本质上就是基于Map的get/put方法。但考虑到JSON对象之间的引用特性，而这种情况下，get/put方法操作的是“引用”，而非引用值本身，因此会导致意想不到的问题，而attr系列方法则始终操作的是值本身。
+p. 值得注意的是，attr系列方法本质上就是基于Map的get/put方法。但考虑到JSON对象之间的引用特性，而这种情况下，get/put方法操作的是“引用”，而非被引用的值本身，因此会导致意想不到的问题，而attr系列方法则始终操作的是值本身。类似地，entrySet()方法返回的键值对中的值也未必是值本身，因此建议使用pairs()方法来遍历键值对。
+
+bc.. for(Entry e: json.pairs()) {
+	System.out.println(e.getKey() + "\t" + e.getValue());
+}
 
 p. attr还有一个语法糖，那就是会将Map（或者Iterable）值自动转换为JSON（或者JSAN）存放。
 
