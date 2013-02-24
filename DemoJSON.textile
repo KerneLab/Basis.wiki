@@ -62,6 +62,15 @@ p. 虽然该方法与attr(String)别无二致，但val(String,Object)则允许�
 bc.. // 带默认值的读取方式，如果键对应的值为null，则返回默认值。
 System.out.println("带默认值读取type属性：" + json.val("type", "default"));
 
+p. attr和val系列方法还对Java基本类型进行了支持，当不能进行正确转换时，attr系列方法返回null，val系列方法则可以通过设定额外的默认值防止返回null。
+
+bc.. Integer id = json.attrInteger("id");
+System.out.println("以整数类型进行读取：" + id);
+id = json.attrInteger("map");
+System.out.println("对于不能转换类型的返回null：" + id);
+id = json.valInteger("map", 123);
+System.out.println("对于不能转换类型的设置默认值：" + id);
+
 p. JSON可以通过反射特性读取POJO，POJO中所有通过getter开放的属性都可以被读取。
 假如有下面的POJO类
 
