@@ -143,6 +143,7 @@ reflect = JSON.Reflect(pojo, memMap);
 System.out.println("反射读取并映射部分属性：" + reflect.toString(0));
 
 p. 对于后续增加的数据，可以通过预先对JSON对象指定反射模板来进行统一反射。
-reflect = new JSON().templateJSAN(DemoPOJO.class, "name", "id", "value");
+
+bc.. reflect = new JSON().templateJSAN(DemoPOJO.class, "name", "id", "value");
 reflect.attr("demo", pojo);
 System.out.println("通过模板对后续加入的数据进行反射：" + reflect.toString(0));
