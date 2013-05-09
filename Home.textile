@@ -1,4 +1,5 @@
 h2. Welcome to the Basis wiki!
 
 "DemoJSON 使用JSON":wiki/DemoJSON
+"DemoJSAN 使用JSAN":wiki/DemoJSAN
 "DemoSQLKit 使用SQLKit":wiki/DemoSQLKit
