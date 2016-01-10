@@ -1,5 +1,5 @@
 h2. Welcome to the Basis wiki!
 
-"DemoJSON 使用JSON":wiki/DemoJSON
-"DemoJSAN 使用JSAN":wiki/DemoJSAN
-"DemoSQLKit 使用SQLKit":wiki/DemoSQLKit
+"DemoJSON 使用JSON":/KerneLab/Basis/wiki/DemoJSON
+"DemoJSAN 使用JSAN":/KerneLab/Basis/wiki/DemoJSAN
+"DemoSQLKit 使用SQLKit":/KerneLab/Basis/wiki/DemoSQLKit
